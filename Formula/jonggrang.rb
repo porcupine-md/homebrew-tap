@@ -7,28 +7,27 @@
 class Jonggrang < Formula
   desc "Run a team of coding agents in one git checkout"
   homepage "https://github.com/porcupine-md/jonggrang"
-  version "0.31.5"
   license "MIT"
 
   # One prebuilt binary per platform. Each tarball holds ./jonggrang.
   on_macos do
     on_arm do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v#{version}/jonggrang-macos-arm64.tar.gz"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.31.5/jonggrang-macos-arm64.tar.gz"
       sha256 "ce194c6cd50b5d12a90a07d4463a65810223de2a1fbeef40516003e33a569063"
     end
     on_intel do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v#{version}/jonggrang-macos-x86_64.tar.gz"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.31.5/jonggrang-macos-x86_64.tar.gz"
       sha256 "15846d49101982c180f86bae3e24605c701bc1adcf3bb91038358e4d298939cc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v#{version}/jonggrang-linux-aarch64.tar.gz"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.31.5/jonggrang-linux-aarch64.tar.gz"
       sha256 "cca1f313b84f7096c8fb7ab728fc9dc81dcd0ae6e5c15ce9693d93944921ac8d"
     end
     on_intel do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v#{version}/jonggrang-linux-x86_64.tar.gz"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.31.5/jonggrang-linux-x86_64.tar.gz"
       sha256 "4b0f420f2818f37335f117d5e84e9d6e86cca840abc0616d39c0c5d6d0c1c64c"
     end
   end
