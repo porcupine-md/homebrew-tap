@@ -12,23 +12,23 @@ class Jonggrang < Formula
   # One prebuilt binary per platform. Each tarball holds ./jonggrang.
   on_macos do
     on_arm do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.46.0/jonggrang-macos-arm64.tar.gz"
-      sha256 "78c4700307c03cb8faa3540cb4647a9d05e8cbd05a27d8ef5805fec02452a7df"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.47.0/jonggrang-macos-arm64.tar.gz"
+      sha256 "2857e9bc4e6683e3170e886578356c2dcf36b5de51c7627ee086ae920ebeef2e"
     end
     on_intel do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.46.0/jonggrang-macos-x86_64.tar.gz"
-      sha256 "28c2f508a59207a9ee04973fb1b754cba75385ee61713d5ed7a1ee43761a7e1e"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.47.0/jonggrang-macos-x86_64.tar.gz"
+      sha256 "eb9df2f4d853b75e6a386724c2b876fb06789fa5438706165651d68708b5b075"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.46.0/jonggrang-linux-aarch64.tar.gz"
-      sha256 "79f39ee2b15c502af631d8119c013a0e687ac190da6e221fcceff5fa22f80fd2"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.47.0/jonggrang-linux-aarch64.tar.gz"
+      sha256 "3c7908d7f0933b5bd34235aef9126520bb4c84c296d192035485e9b141d3c23a"
     end
     on_intel do
-      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.46.0/jonggrang-linux-x86_64.tar.gz"
-      sha256 "0a7dbf22d74448cd31fc327f7449726e42fedb12d24085e4b5692b24ac0fca55"
+      url "https://github.com/porcupine-md/jonggrang/releases/download/v0.47.0/jonggrang-linux-x86_64.tar.gz"
+      sha256 "8170644573e36771ecfc01716b46bb081929914aaff60ccd5a32adbcc50319b3"
     end
   end
 
